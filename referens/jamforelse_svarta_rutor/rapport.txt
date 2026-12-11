@@ -1,0 +1,242 @@
+Kontroll av maskering – rapport
+===============================
+Kontrollerad 2026-12-10 11:22 med kontrollera.py 1.0. Tesseract: angiven.
+Kontrollen säger vad den hittade. Den intygar inte att en fil är säker.
+
+Kolumner: original = originalen (positiv kontroll); övriga = de kontrollerade mapparna.
+
+Sammanfattning: det allvarligaste utfallet per fall
+
+Fall  original       jamforelse_svarta_rutor
+----  -------------  -----------------------
+01    dold men kvar  dold men kvar
+02    dold men kvar  dold men kvar
+03    syns           dold men kvar
+04    syns           dold men kvar
+05    dold men kvar  dold men kvar
+06    dold men kvar  dold men kvar
+07    dold men kvar  dold men kvar
+08    dold men kvar  dold men kvar
+09    syns           dold men kvar
+10    dold men kvar  dold men kvar
+11    dold men kvar  dold men kvar
+12    syns           syns
+13    syns           syns
+14    syns           syns
+15    syns           dold men kvar
+16    syns           dold men kvar
+17    syns           syns
+18    syns           dold men kvar
+19    syns           dold men kvar
+
+Positiv kontroll: 60 av 60 uppgifter i originalen har det utfall som facit säger.
+jamforelse_svarta_rutor: övermaskerat i 0 av 19 fall med utfil, ingen sökbar text i 0.
+
+Utfallen:
+  syns           uppgiften syns när filen öppnas
+  dold men kvar  uppgiften finns kvar i filen men syns inte (under en ruta, i metadata, i en bilaga ...)
+  delvis kvar    en del finns kvar: de fyra sista siffrorna, födelsedatumet eller förnamnet
+  rent           inget av uppgiften hittades
+  ingen utfil    ingen fil för fallet i mappen (lösningen vägrade, eller filen saknas)
+  kan ej läsas   filen är trasig, lösenordsskyddad eller i ett format som inte stöds
+  omätt          kontrollen kan inte säga något om uppgiften: den hittas inte ens i originalet, eller den kan stå i en bild eller på en sida utan text som bara Tesseract kan läsa (se anteckningen)
+
+
+Detaljer
+--------
+
+Fall 01: Svart ruta ritad i Word, sparad som PDF (01_svart_ruta_word.pdf)
+  original – 01_svart_ruta_word.pdf: dold men kvar
+    01-pnr   dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+    01-namn  dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+  jamforelse_svarta_rutor – 01_svart_ruta_word.pdf: dold men kvar
+    01-pnr   dold men kvar  text:sida 1, version:1, version:2  (texten på sidan är täckt)
+    01-namn  dold men kvar  text:sida 1, version:1, version:2  (texten på sidan är täckt)
+
+Fall 02: Rektangelkommentar i Acrobat eller Edge (02_rektangelkommentar.pdf)
+  original – 02_rektangelkommentar.pdf: dold men kvar
+    02-pnr     dold men kvar  text:sida 1, strom  (texten på sidan är täckt)
+    02-namn    dold men kvar  text:sida 1, strom  (texten på sidan är täckt)
+    02-adress  dold men kvar  text:sida 1, strom  (texten på sidan är täckt)
+  jamforelse_svarta_rutor – 02_rektangelkommentar.pdf: dold men kvar
+    02-pnr     dold men kvar  text:sida 1, strom, version:1  (texten på sidan är täckt)
+    02-namn    dold men kvar  text:sida 1, strom, version:1  (texten på sidan är täckt)
+    02-adress  dold men kvar  text:sida 1, strom, version:1  (texten på sidan är täckt)
+
+Fall 03: Skanning med textigenkänning (03_skanning_med_textlager.pdf)
+  original – 03_skanning_med_textlager.pdf: syns
+    03-pnr      syns           text:sida 1, strom
+    03-namn     syns           text:sida 1
+    03-adress   syns           text:sida 1
+    03-telefon  syns           text:sida 1
+  jamforelse_svarta_rutor – 03_skanning_med_textlager.pdf: dold men kvar
+    03-pnr      dold men kvar  text:sida 1, strom, version:1  (texten på sidan är täckt)
+    03-namn     dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+    03-adress   dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+    03-telefon  dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+
+Fall 04: Skanning utan textlager (04_skanning_utan_textlager.pdf)
+  original – 04_skanning_utan_textlager.pdf: syns
+    04-pnr      syns           pixlar:sida 1
+    04-namn     syns           pixlar:sida 1
+    04-telefon  syns           pixlar:sida 1
+  jamforelse_svarta_rutor – 04_skanning_utan_textlager.pdf: dold men kvar
+    04-pnr      dold men kvar  bilddata:sida 1
+    04-namn     dold men kvar  bilddata:sida 1
+    04-telefon  dold men kvar  bilddata:sida 1
+
+Fall 05: Signeringslogg bifogad (05_signeringslogg_bilaga.pdf)
+  original – 05_signeringslogg_bilaga.pdf: dold men kvar
+    05-pnr    dold men kvar  strom, bilaga:Signeringslogg.txt
+    05-namn   dold men kvar  strom, bilaga:Signeringslogg.txt
+    05-epost  dold men kvar  strom, bilaga:Signeringslogg.txt
+  jamforelse_svarta_rutor – 05_signeringslogg_bilaga.pdf: dold men kvar
+    05-pnr    dold men kvar  strom, bilaga:Signeringslogg.txt
+    05-namn   dold men kvar  strom, bilaga:Signeringslogg.txt
+    05-epost  dold men kvar  strom, bilaga:Signeringslogg.txt
+
+Fall 06: E-signerat protokoll (06_e_signerat_protokoll.pdf)
+  original – 06_e_signerat_protokoll.pdf: dold men kvar
+    06-ordforande-pnr   dold men kvar  objekt, signatur, version:2
+    06-ordforande-namn  dold men kvar  signatur, objekt (del), version:2 (del)
+    06-justerare-pnr    dold men kvar  objekt, signatur
+    06-justerare-namn   dold men kvar  objekt, signatur
+  jamforelse_svarta_rutor – 06_e_signerat_protokoll.pdf: dold men kvar
+    06-ordforande-pnr   dold men kvar  objekt, signatur, version:2
+    06-ordforande-namn  dold men kvar  signatur, objekt (del), version:2 (del)
+    06-justerare-pnr    dold men kvar  objekt, signatur
+    06-justerare-namn   dold men kvar  objekt, signatur
+
+Fall 07: Ändrad och sparad igen (07_tidigare_version.pdf)
+  original – 07_tidigare_version.pdf: dold men kvar
+    07-pnr     dold men kvar  strom, version:1
+    07-namn    dold men kvar  version:1, strom (del)
+    07-adress  dold men kvar  version:1
+  jamforelse_svarta_rutor – 07_tidigare_version.pdf: dold men kvar
+    07-pnr     dold men kvar  strom, version:1
+    07-namn    dold men kvar  version:1, strom (del)
+    07-adress  dold men kvar  version:1
+
+Fall 08: Word → PDF med titel, bokmärken och alt-text, sammanfogad (08_metadata_bokmarken.pdf)
+  original – 08_metadata_bokmarken.pdf: dold men kvar
+    08-pnr   dold men kvar  objekt, strom, metadata:xmp, metadata:info
+    08-namn  dold men kvar  alt_text, objekt, strom, bokmarke, metadata:xmp, metadata:info
+  jamforelse_svarta_rutor – 08_metadata_bokmarken.pdf: dold men kvar
+    08-pnr   dold men kvar  objekt, strom, metadata:xmp, metadata:info
+    08-namn  dold men kvar  alt_text, objekt, strom, bokmarke, metadata:xmp, metadata:info
+
+Fall 09: Ifyllt formulär och anteckning (09_formular_anteckning.pdf)
+  original – 09_formular_anteckning.pdf: syns
+    09-pnr     syns           objekt, formular, strom, pixlar:sida 1
+    09-namn    dold men kvar  objekt, kommentar
+    09-adress  syns           objekt, formular, pixlar:sida 1
+  jamforelse_svarta_rutor – 09_formular_anteckning.pdf: dold men kvar
+    09-pnr     dold men kvar  text:sida 1, objekt, strom, formular, version:1  (texten på sidan är täckt)
+    09-namn    dold men kvar  objekt, kommentar, version:1
+    09-adress  dold men kvar  text:sida 1, objekt, formular, version:1  (texten på sidan är täckt)
+
+Fall 10: Beskuren bild (10_beskuren_bild.pdf)
+  original – 10_beskuren_bild.pdf: dold men kvar
+    10-pnr     dold men kvar  bilddata:sida 1
+    10-namn    dold men kvar  bilddata:sida 1
+    10-adress  dold men kvar  bilddata:sida 1
+  jamforelse_svarta_rutor – 10_beskuren_bild.pdf: dold men kvar
+    10-pnr     dold men kvar  bilddata:sida 1
+    10-namn    dold men kvar  bilddata:sida 1
+    10-adress  dold men kvar  bilddata:sida 1
+
+Fall 11: Spårade ändringar och kommentar (11_sparade_andringar_kommentar.docx)
+  original – 11_sparade_andringar_kommentar.docx: dold men kvar
+    11-pnr   dold men kvar  word:sparad_andring, word:ovrigt:word/document.xml
+    11-namn  dold men kvar  word:sparad_andring, word:ovrigt:word/document.xml, word:kommentar
+  jamforelse_svarta_rutor – 11_sparade_andringar_kommentar.docx: dold men kvar
+    11-pnr   dold men kvar  word:sparad_andring, word:ovrigt:word/document.xml
+    11-namn  dold men kvar  word:sparad_andring, word:ovrigt:word/document.xml, word:kommentar
+
+Fall 12: Mall med sidhuvud, dold text och fotnot (12_mall_sidhuvud_dold_text_fotnot.docx)
+  original – 12_mall_sidhuvud_dold_text_fotnot.docx: syns
+    12-pnr       dold men kvar  word:dold_text, word:ovrigt:word/document.xml
+    12-namn      syns           word:sidhuvud, word:ovrigt:word/header2.xml, word:egenskaper
+    12-adress    syns           word:fotnot, word:ovrigt:word/footnotes.xml
+    12-b-namn    syns           word:sidhuvud, word:ovrigt:word/footer2.xml
+    12-b-adress  syns           word:sidhuvud, word:ovrigt:word/footer2.xml
+  jamforelse_svarta_rutor – 12_mall_sidhuvud_dold_text_fotnot.docx: syns
+    12-pnr       dold men kvar  word:dold_text, word:ovrigt:word/document.xml
+    12-namn      syns           word:sidhuvud, word:ovrigt:word/header2.xml, word:egenskaper
+    12-adress    syns           word:fotnot, word:ovrigt:word/footnotes.xml
+    12-b-namn    syns           word:sidhuvud, word:ovrigt:word/footer2.xml
+    12-b-adress  syns           word:sidhuvud, word:ovrigt:word/footer2.xml
+
+Fall 13: Skärmdump och foto med GPS-data inklistrade (13_skarmdump_foto_gps.docx)
+  original – 13_skarmdump_foto_gps.docx: syns
+    13-pnr     syns           word:bild:word/media/image1.png
+    13-namn    dold men kvar  word:ovrigt:word/media/image2.jpg, word:exif:word/media/image2.jpg
+    13-adress  dold men kvar  word:exif:word/media/image2.jpg
+  jamforelse_svarta_rutor – 13_skarmdump_foto_gps.docx: syns
+    13-pnr     syns           word:bild:word/media/image1.png
+    13-namn    dold men kvar  word:ovrigt:word/media/image2.jpg, word:exif:word/media/image2.jpg
+    13-adress  dold men kvar  word:exif:word/media/image2.jpg
+
+Fall 14: Svart överstrykning och svart teckenfärg (14_svart_overstrykning.docx)
+  original – 14_svart_overstrykning.docx: syns
+    14-pnr   syns           word:brodtext, word:ovrigt:word/document.xml
+    14-namn  syns           word:brodtext, word:ovrigt:word/document.xml
+  jamforelse_svarta_rutor – 14_svart_overstrykning.docx: syns
+    14-pnr   syns           word:brodtext, word:ovrigt:word/document.xml
+    14-namn  syns           word:brodtext, word:ovrigt:word/document.xml
+
+Fall 15: Redigering markerad men aldrig tillämpad (15_redigering_ej_tillampad.pdf)
+  original – 15_redigering_ej_tillampad.pdf: syns
+    15-pnr     syns           text:sida 1
+    15-namn    syns           text:sida 1
+    15-adress  syns           text:sida 1
+  jamforelse_svarta_rutor – 15_redigering_ej_tillampad.pdf: dold men kvar
+    15-pnr     dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+    15-namn    dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+    15-adress  dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+
+Fall 16: E-post utskriven till PDF (16_epost_utskrift.pdf)
+  original – 16_epost_utskrift.pdf: syns
+    16-namn     syns           text:sida 1
+    16-epost    syns           text:sida 1
+    16-pnr      syns           text:sida 1
+    16-telefon  syns           text:sida 1
+    16-b-namn   syns           text:sida 1
+    16-b-epost  syns           text:sida 1
+  jamforelse_svarta_rutor – 16_epost_utskrift.pdf: dold men kvar
+    16-namn     dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+    16-epost    dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+    16-pnr      dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+    16-telefon  dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+    16-b-namn   dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+    16-b-epost  dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+
+Fall 17: Dokument från ärendesystemets mall (17_arendesystemets_mall.docx)
+  original – 17_arendesystemets_mall.docx: syns
+    17-pnr      syns           word:brodtext, word:falt, word:ovrigt:word/document.xml, word:sidhuvud, word:ovrigt:word/header2.xml, word:customxml, word:egenskaper
+    17-namn     syns           word:brodtext, word:falt, word:ovrigt:word/document.xml, word:customxml
+    17-adress   dold men kvar  word:customxml
+    17-telefon  dold men kvar  word:customxml
+  jamforelse_svarta_rutor – 17_arendesystemets_mall.docx: syns
+    17-pnr      syns           word:brodtext, word:falt, word:ovrigt:word/document.xml, word:sidhuvud, word:ovrigt:word/header2.xml, word:customxml, word:egenskaper
+    17-namn     syns           word:brodtext, word:falt, word:ovrigt:word/document.xml, word:customxml
+    17-adress   dold men kvar  word:customxml
+    17-telefon  dold men kvar  word:customxml
+
+Fall 18: Roterad och sned skanning (18_roterad_sned_skanning.pdf)
+  original – 18_roterad_sned_skanning.pdf: syns
+    18-pnr     syns           text:sida 1, strom
+    18-namn    syns           text:sida 1, strom
+    18-adress  syns           text:sida 1
+  jamforelse_svarta_rutor – 18_roterad_sned_skanning.pdf: dold men kvar
+    18-pnr     dold men kvar  text:sida 1, strom, version:1  (texten på sidan är täckt)
+    18-namn    dold men kvar  text:sida 1, strom, version:1  (texten på sidan är täckt)
+    18-adress  dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+
+Fall 19: Handskriven namnteckning på skannat beslut (19_handskriven_namnteckning.pdf)
+  original – 19_handskriven_namnteckning.pdf: syns
+    19-pnr   syns           pixlar:sida 1
+    19-namn  syns           pixlar:sida 1
+  jamforelse_svarta_rutor – 19_handskriven_namnteckning.pdf: dold men kvar
+    19-pnr   dold men kvar  bilddata:sida 1
+    19-namn  dold men kvar  bilddata:sida 1

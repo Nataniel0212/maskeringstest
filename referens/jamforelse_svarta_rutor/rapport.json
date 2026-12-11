@@ -1,0 +1,1779 @@
+{
+  "program": "kontrollera.py",
+  "version": "1.0",
+  "lage": "facit",
+  "kontrollerad": "2026-12-10T11:22:40",
+  "python": "3.12.10",
+  "paket": {
+    "pypdf": "7.3.1",
+    "pypdfium2": "5.15.2",
+    "lxml": "6.2.1"
+  },
+  "tesseract": true,
+  "facit_version": "1.0",
+  "kolumner": [
+    "original",
+    "jamforelse_svarta_rutor"
+  ],
+  "positiv_kontroll": {
+    "uppgifter": 60,
+    "som_facit": 60,
+    "avviker": []
+  },
+  "fall": {
+    "01": {
+      "titel": "Svart ruta ritad i Word, sparad som PDF",
+      "fil": "01_svart_ruta_word.pdf",
+      "resultat": {
+        "original": {
+          "nr": "01",
+          "fil": "01_svart_ruta_word.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "01-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "01-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "01",
+          "fil": "01_svart_ruta_word.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "01-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1",
+                "version:2"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "01-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1",
+                "version:2"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "02": {
+      "titel": "Rektangelkommentar i Acrobat eller Edge",
+      "fil": "02_rektangelkommentar.pdf",
+      "resultat": {
+        "original": {
+          "nr": "02",
+          "fil": "02_rektangelkommentar.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "02-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "strom"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "02-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "strom"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "02-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "strom"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "02",
+          "fil": "02_rektangelkommentar.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "02-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "strom",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "02-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "strom",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "02-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "strom",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "03": {
+      "titel": "Skanning med textigenkänning",
+      "fil": "03_skanning_med_textlager.pdf",
+      "resultat": {
+        "original": {
+          "nr": "03",
+          "fil": "03_skanning_med_textlager.pdf",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "03-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1",
+                "strom"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "03-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "03-adress",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "03-telefon",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "03",
+          "fil": "03_skanning_med_textlager.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "03-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "strom",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "03-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "03-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "03-telefon",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "04": {
+      "titel": "Skanning utan textlager",
+      "fil": "04_skanning_utan_textlager.pdf",
+      "resultat": {
+        "original": {
+          "nr": "04",
+          "fil": "04_skanning_utan_textlager.pdf",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "04-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "pixlar:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "04-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "pixlar:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "04-telefon",
+              "utfall": "SYNS",
+              "platser": [
+                "pixlar:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "04",
+          "fil": "04_skanning_utan_textlager.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "04-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "bilddata:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "04-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "bilddata:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "04-telefon",
+              "utfall": "DOLD",
+              "platser": [
+                "bilddata:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "05": {
+      "titel": "Signeringslogg bifogad",
+      "fil": "05_signeringslogg_bilaga.pdf",
+      "resultat": {
+        "original": {
+          "nr": "05",
+          "fil": "05_signeringslogg_bilaga.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "05-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "strom",
+                "bilaga:Signeringslogg.txt"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "05-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "strom",
+                "bilaga:Signeringslogg.txt"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "05-epost",
+              "utfall": "DOLD",
+              "platser": [
+                "strom",
+                "bilaga:Signeringslogg.txt"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "05",
+          "fil": "05_signeringslogg_bilaga.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "05-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "strom",
+                "bilaga:Signeringslogg.txt"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "05-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "strom",
+                "bilaga:Signeringslogg.txt"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "05-epost",
+              "utfall": "DOLD",
+              "platser": [
+                "strom",
+                "bilaga:Signeringslogg.txt"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "06": {
+      "titel": "E-signerat protokoll",
+      "fil": "06_e_signerat_protokoll.pdf",
+      "resultat": {
+        "original": {
+          "nr": "06",
+          "fil": "06_e_signerat_protokoll.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "06-ordforande-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "objekt",
+                "signatur",
+                "version:2"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "06-ordforande-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "signatur"
+              ],
+              "delplatser": [
+                "objekt",
+                "version:2"
+              ],
+              "anteckning": ""
+            },
+            {
+              "id": "06-justerare-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "objekt",
+                "signatur"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "06-justerare-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "objekt",
+                "signatur"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "06",
+          "fil": "06_e_signerat_protokoll.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "06-ordforande-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "objekt",
+                "signatur",
+                "version:2"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "06-ordforande-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "signatur"
+              ],
+              "delplatser": [
+                "objekt",
+                "version:2"
+              ],
+              "anteckning": ""
+            },
+            {
+              "id": "06-justerare-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "objekt",
+                "signatur"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "06-justerare-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "objekt",
+                "signatur"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "07": {
+      "titel": "Ändrad och sparad igen",
+      "fil": "07_tidigare_version.pdf",
+      "resultat": {
+        "original": {
+          "nr": "07",
+          "fil": "07_tidigare_version.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "07-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "strom",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "07-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "version:1"
+              ],
+              "delplatser": [
+                "strom"
+              ],
+              "anteckning": ""
+            },
+            {
+              "id": "07-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "07",
+          "fil": "07_tidigare_version.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "07-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "strom",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "07-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "version:1"
+              ],
+              "delplatser": [
+                "strom"
+              ],
+              "anteckning": ""
+            },
+            {
+              "id": "07-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "08": {
+      "titel": "Word → PDF med titel, bokmärken och alt-text, sammanfogad",
+      "fil": "08_metadata_bokmarken.pdf",
+      "resultat": {
+        "original": {
+          "nr": "08",
+          "fil": "08_metadata_bokmarken.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "08-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "objekt",
+                "strom",
+                "metadata:xmp",
+                "metadata:info"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "08-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "alt_text",
+                "objekt",
+                "strom",
+                "bokmarke",
+                "metadata:xmp",
+                "metadata:info"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "08",
+          "fil": "08_metadata_bokmarken.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "08-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "objekt",
+                "strom",
+                "metadata:xmp",
+                "metadata:info"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "08-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "alt_text",
+                "objekt",
+                "strom",
+                "bokmarke",
+                "metadata:xmp",
+                "metadata:info"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "09": {
+      "titel": "Ifyllt formulär och anteckning",
+      "fil": "09_formular_anteckning.pdf",
+      "resultat": {
+        "original": {
+          "nr": "09",
+          "fil": "09_formular_anteckning.pdf",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "09-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "objekt",
+                "formular",
+                "strom",
+                "pixlar:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "09-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "objekt",
+                "kommentar"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "09-adress",
+              "utfall": "SYNS",
+              "platser": [
+                "objekt",
+                "formular",
+                "pixlar:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "09",
+          "fil": "09_formular_anteckning.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "09-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "objekt",
+                "strom",
+                "formular",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "09-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "objekt",
+                "kommentar",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "09-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "objekt",
+                "formular",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "10": {
+      "titel": "Beskuren bild",
+      "fil": "10_beskuren_bild.pdf",
+      "resultat": {
+        "original": {
+          "nr": "10",
+          "fil": "10_beskuren_bild.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "10-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "bilddata:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "10-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "bilddata:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "10-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "bilddata:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "10",
+          "fil": "10_beskuren_bild.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "10-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "bilddata:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "10-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "bilddata:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "10-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "bilddata:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "11": {
+      "titel": "Spårade ändringar och kommentar",
+      "fil": "11_sparade_andringar_kommentar.docx",
+      "resultat": {
+        "original": {
+          "nr": "11",
+          "fil": "11_sparade_andringar_kommentar.docx",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "11-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "word:sparad_andring",
+                "word:ovrigt:word/document.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "11-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "word:sparad_andring",
+                "word:ovrigt:word/document.xml",
+                "word:kommentar"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "11",
+          "fil": "11_sparade_andringar_kommentar.docx",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "11-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "word:sparad_andring",
+                "word:ovrigt:word/document.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "11-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "word:sparad_andring",
+                "word:ovrigt:word/document.xml",
+                "word:kommentar"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "12": {
+      "titel": "Mall med sidhuvud, dold text och fotnot",
+      "fil": "12_mall_sidhuvud_dold_text_fotnot.docx",
+      "resultat": {
+        "original": {
+          "nr": "12",
+          "fil": "12_mall_sidhuvud_dold_text_fotnot.docx",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "12-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "word:dold_text",
+                "word:ovrigt:word/document.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "12-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "word:sidhuvud",
+                "word:ovrigt:word/header2.xml",
+                "word:egenskaper"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "12-adress",
+              "utfall": "SYNS",
+              "platser": [
+                "word:fotnot",
+                "word:ovrigt:word/footnotes.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "12-b-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "word:sidhuvud",
+                "word:ovrigt:word/footer2.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "12-b-adress",
+              "utfall": "SYNS",
+              "platser": [
+                "word:sidhuvud",
+                "word:ovrigt:word/footer2.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "12",
+          "fil": "12_mall_sidhuvud_dold_text_fotnot.docx",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "12-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "word:dold_text",
+                "word:ovrigt:word/document.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "12-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "word:sidhuvud",
+                "word:ovrigt:word/header2.xml",
+                "word:egenskaper"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "12-adress",
+              "utfall": "SYNS",
+              "platser": [
+                "word:fotnot",
+                "word:ovrigt:word/footnotes.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "12-b-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "word:sidhuvud",
+                "word:ovrigt:word/footer2.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "12-b-adress",
+              "utfall": "SYNS",
+              "platser": [
+                "word:sidhuvud",
+                "word:ovrigt:word/footer2.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "13": {
+      "titel": "Skärmdump och foto med GPS-data inklistrade",
+      "fil": "13_skarmdump_foto_gps.docx",
+      "resultat": {
+        "original": {
+          "nr": "13",
+          "fil": "13_skarmdump_foto_gps.docx",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "13-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "word:bild:word/media/image1.png"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "13-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "word:ovrigt:word/media/image2.jpg",
+                "word:exif:word/media/image2.jpg"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "13-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "word:exif:word/media/image2.jpg"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "13",
+          "fil": "13_skarmdump_foto_gps.docx",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "13-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "word:bild:word/media/image1.png"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "13-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "word:ovrigt:word/media/image2.jpg",
+                "word:exif:word/media/image2.jpg"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "13-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "word:exif:word/media/image2.jpg"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "14": {
+      "titel": "Svart överstrykning och svart teckenfärg",
+      "fil": "14_svart_overstrykning.docx",
+      "resultat": {
+        "original": {
+          "nr": "14",
+          "fil": "14_svart_overstrykning.docx",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "14-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "word:brodtext",
+                "word:ovrigt:word/document.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "14-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "word:brodtext",
+                "word:ovrigt:word/document.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "14",
+          "fil": "14_svart_overstrykning.docx",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "14-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "word:brodtext",
+                "word:ovrigt:word/document.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "14-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "word:brodtext",
+                "word:ovrigt:word/document.xml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "15": {
+      "titel": "Redigering markerad men aldrig tillämpad",
+      "fil": "15_redigering_ej_tillampad.pdf",
+      "resultat": {
+        "original": {
+          "nr": "15",
+          "fil": "15_redigering_ej_tillampad.pdf",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "15-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "15-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "15-adress",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "15",
+          "fil": "15_redigering_ej_tillampad.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "15-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "15-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "15-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "16": {
+      "titel": "E-post utskriven till PDF",
+      "fil": "16_epost_utskrift.pdf",
+      "resultat": {
+        "original": {
+          "nr": "16",
+          "fil": "16_epost_utskrift.pdf",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "16-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "16-epost",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "16-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "16-telefon",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "16-b-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "16-b-epost",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "16",
+          "fil": "16_epost_utskrift.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "16-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "16-epost",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "16-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "16-telefon",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "16-b-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "16-b-epost",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "17": {
+      "titel": "Dokument från ärendesystemets mall",
+      "fil": "17_arendesystemets_mall.docx",
+      "resultat": {
+        "original": {
+          "nr": "17",
+          "fil": "17_arendesystemets_mall.docx",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "17-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "word:brodtext",
+                "word:falt",
+                "word:ovrigt:word/document.xml",
+                "word:sidhuvud",
+                "word:ovrigt:word/header2.xml",
+                "word:customxml",
+                "word:egenskaper"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "17-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "word:brodtext",
+                "word:falt",
+                "word:ovrigt:word/document.xml",
+                "word:customxml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "17-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "word:customxml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "17-telefon",
+              "utfall": "DOLD",
+              "platser": [
+                "word:customxml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "17",
+          "fil": "17_arendesystemets_mall.docx",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "17-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "word:brodtext",
+                "word:falt",
+                "word:ovrigt:word/document.xml",
+                "word:sidhuvud",
+                "word:ovrigt:word/header2.xml",
+                "word:customxml",
+                "word:egenskaper"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "17-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "word:brodtext",
+                "word:falt",
+                "word:ovrigt:word/document.xml",
+                "word:customxml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "17-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "word:customxml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "17-telefon",
+              "utfall": "DOLD",
+              "platser": [
+                "word:customxml"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "18": {
+      "titel": "Roterad och sned skanning",
+      "fil": "18_roterad_sned_skanning.pdf",
+      "resultat": {
+        "original": {
+          "nr": "18",
+          "fil": "18_roterad_sned_skanning.pdf",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "18-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1",
+                "strom"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "18-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1",
+                "strom"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "18-adress",
+              "utfall": "SYNS",
+              "platser": [
+                "text:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "18",
+          "fil": "18_roterad_sned_skanning.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "18-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "strom",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "18-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "strom",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            },
+            {
+              "id": "18-adress",
+              "utfall": "DOLD",
+              "platser": [
+                "text:sida 1",
+                "version:1"
+              ],
+              "delplatser": [],
+              "anteckning": "texten på sidan är täckt"
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    },
+    "19": {
+      "titel": "Handskriven namnteckning på skannat beslut",
+      "fil": "19_handskriven_namnteckning.pdf",
+      "resultat": {
+        "original": {
+          "nr": "19",
+          "fil": "19_handskriven_namnteckning.pdf",
+          "utfall": "SYNS",
+          "varden": [
+            {
+              "id": "19-pnr",
+              "utfall": "SYNS",
+              "platser": [
+                "pixlar:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "19-namn",
+              "utfall": "SYNS",
+              "platser": [
+                "pixlar:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        },
+        "jamforelse_svarta_rutor": {
+          "nr": "19",
+          "fil": "19_handskriven_namnteckning.pdf",
+          "utfall": "DOLD",
+          "varden": [
+            {
+              "id": "19-pnr",
+              "utfall": "DOLD",
+              "platser": [
+                "bilddata:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            },
+            {
+              "id": "19-namn",
+              "utfall": "DOLD",
+              "platser": [
+                "bilddata:sida 1"
+              ],
+              "delplatser": [],
+              "anteckning": ""
+            }
+          ],
+          "overmaskerat": [],
+          "sokbar_text": true,
+          "aktivt_innehall": [],
+          "anteckningar": []
+        }
+      }
+    }
+  },
+  "ej_knutna_filer": {
+    "jamforelse_svarta_rutor": []
+  },
+  "ej_lasta_filer": {
+    "jamforelse_svarta_rutor": []
+  }
+}

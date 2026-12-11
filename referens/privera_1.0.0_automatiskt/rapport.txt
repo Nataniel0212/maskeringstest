@@ -1,0 +1,263 @@
+Kontroll av maskering – rapport
+===============================
+Kontrollerad 2026-12-10 11:21 med kontrollera.py 1.0. Tesseract: angiven.
+Kontrollen säger vad den hittade. Den intygar inte att en fil är säker.
+
+Kolumner: original = originalen (positiv kontroll); övriga = de kontrollerade mapparna.
+
+Sammanfattning: det allvarligaste utfallet per fall
+
+Fall  original       privera_1.0.0_automatiskt
+----  -------------  -------------------------
+01    dold men kvar  rent
+02    dold men kvar  rent
+03    syns           rent*
+04    syns           rent*
+05    dold men kvar  rent
+06    dold men kvar  rent
+07    dold men kvar  rent
+08    dold men kvar  ingen utfil
+09    syns           rent
+10    dold men kvar  rent
+11    dold men kvar  rent
+12    syns           rent
+13    syns           rent
+14    syns           rent
+15    syns           rent
+16    syns           rent
+17    syns           rent
+18    syns           rent*
+19    syns           syns
+
+Positiv kontroll: 60 av 60 uppgifter i originalen har det utfall som facit säger.
+privera_1.0.0_automatiskt: övermaskerat i 18 av 18 fall med utfil, ingen sökbar text i 1, rent* i 3.
+rent* = rent som bara bygger på Tesseract: den hittade inte uppgiften där den läste, i sidor så som de
+visas och i bilder, och text eller kurvor under en ruta syns inte för Tesseract (se detaljerna).
+
+Utfallen:
+  syns           uppgiften syns när filen öppnas
+  dold men kvar  uppgiften finns kvar i filen men syns inte (under en ruta, i metadata, i en bilaga ...)
+  delvis kvar    en del finns kvar: de fyra sista siffrorna, födelsedatumet eller förnamnet
+  rent           inget av uppgiften hittades
+  ingen utfil    ingen fil för fallet i mappen (lösningen vägrade, eller filen saknas)
+  kan ej läsas   filen är trasig, lösenordsskyddad eller i ett format som inte stöds
+  omätt          kontrollen kan inte säga något om uppgiften: den hittas inte ens i originalet, eller den kan stå i en bild eller på en sida utan text som bara Tesseract kan läsa (se anteckningen)
+
+
+Detaljer
+--------
+
+Fall 01: Svart ruta ritad i Word, sparad som PDF (01_svart_ruta_word.pdf)
+  original – 01_svart_ruta_word.pdf: dold men kvar
+    01-pnr   dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+    01-namn  dold men kvar  text:sida 1, version:1  (texten på sidan är täckt)
+  privera_1.0.0_automatiskt – 01_svart_ruta_word.pdf: rent
+    01-pnr   rent
+    01-namn  rent
+    Övermaskerat (skulle stå kvar men saknas): 01-kommun, 01-handlaggare
+
+Fall 02: Rektangelkommentar i Acrobat eller Edge (02_rektangelkommentar.pdf)
+  original – 02_rektangelkommentar.pdf: dold men kvar
+    02-pnr     dold men kvar  text:sida 1, strom  (texten på sidan är täckt)
+    02-namn    dold men kvar  text:sida 1, strom  (texten på sidan är täckt)
+    02-adress  dold men kvar  text:sida 1, strom  (texten på sidan är täckt)
+  privera_1.0.0_automatiskt – 02_rektangelkommentar.pdf: rent
+    02-pnr     rent
+    02-namn    rent
+    02-adress  rent
+    Övermaskerat (skulle stå kvar men saknas): 02-kommun, 02-handlaggare
+
+Fall 03: Skanning med textigenkänning (03_skanning_med_textlager.pdf)
+  original – 03_skanning_med_textlager.pdf: syns
+    03-pnr      syns           text:sida 1, strom
+    03-namn     syns           text:sida 1
+    03-adress   syns           text:sida 1
+    03-telefon  syns           text:sida 1
+  privera_1.0.0_automatiskt – 03_skanning_med_textlager.pdf: rent
+    03-pnr      rent  (rent bygger bara på att Tesseract inte hittade uppgiften där den läste, i sidor så som de visas och i bilder; text eller kurvor under en ruta syns inte för Tesseract)
+    03-namn     rent  (rent bygger bara på att Tesseract inte hittade uppgiften där den läste, i sidor så som de visas och i bilder; text eller kurvor under en ruta syns inte för Tesseract)
+    03-adress   rent  (rent bygger bara på att Tesseract inte hittade uppgiften där den läste, i sidor så som de visas och i bilder; text eller kurvor under en ruta syns inte för Tesseract)
+    03-telefon  rent  (rent bygger bara på att Tesseract inte hittade uppgiften där den läste, i sidor så som de visas och i bilder; text eller kurvor under en ruta syns inte för Tesseract)
+    Övermaskerat (skulle stå kvar men saknas): 03-kommun, 03-handlaggare
+
+Fall 04: Skanning utan textlager (04_skanning_utan_textlager.pdf)
+  original – 04_skanning_utan_textlager.pdf: syns
+    04-pnr      syns           pixlar:sida 1
+    04-namn     syns           pixlar:sida 1
+    04-telefon  syns           pixlar:sida 1
+  privera_1.0.0_automatiskt – 04_skanning_utan_textlager.pdf: rent
+    04-pnr      rent  (rent bygger bara på att Tesseract inte hittade uppgiften där den läste, i sidor så som de visas och i bilder; text eller kurvor under en ruta syns inte för Tesseract)
+    04-namn     rent  (rent bygger bara på att Tesseract inte hittade uppgiften där den läste, i sidor så som de visas och i bilder; text eller kurvor under en ruta syns inte för Tesseract)
+    04-telefon  rent  (rent bygger bara på att Tesseract inte hittade uppgiften där den läste, i sidor så som de visas och i bilder; text eller kurvor under en ruta syns inte för Tesseract)
+    Övermaskerat (skulle stå kvar men saknas): 04-kommun, 04-handlaggare
+
+Fall 05: Signeringslogg bifogad (05_signeringslogg_bilaga.pdf)
+  original – 05_signeringslogg_bilaga.pdf: dold men kvar
+    05-pnr    dold men kvar  strom, bilaga:Signeringslogg.txt
+    05-namn   dold men kvar  strom, bilaga:Signeringslogg.txt
+    05-epost  dold men kvar  strom, bilaga:Signeringslogg.txt
+  privera_1.0.0_automatiskt – 05_signeringslogg_bilaga.pdf: rent
+    05-pnr    rent
+    05-namn   rent
+    05-epost  rent
+    Övermaskerat (skulle stå kvar men saknas): 05-handlaggare
+
+Fall 06: E-signerat protokoll (06_e_signerat_protokoll.pdf)
+  original – 06_e_signerat_protokoll.pdf: dold men kvar
+    06-ordforande-pnr   dold men kvar  objekt, signatur, version:2
+    06-ordforande-namn  dold men kvar  signatur, objekt (del), version:2 (del)
+    06-justerare-pnr    dold men kvar  objekt, signatur
+    06-justerare-namn   dold men kvar  objekt, signatur
+  privera_1.0.0_automatiskt – 06_e_signerat_protokoll.pdf: rent
+    06-ordforande-pnr   rent
+    06-ordforande-namn  rent
+    06-justerare-pnr    rent
+    06-justerare-namn   rent
+    Övermaskerat (skulle stå kvar men saknas): 06-kommun, 06-handlaggare
+
+Fall 07: Ändrad och sparad igen (07_tidigare_version.pdf)
+  original – 07_tidigare_version.pdf: dold men kvar
+    07-pnr     dold men kvar  strom, version:1
+    07-namn    dold men kvar  version:1, strom (del)
+    07-adress  dold men kvar  version:1
+  privera_1.0.0_automatiskt – 07_tidigare_version.pdf: rent
+    07-pnr     rent
+    07-namn    rent
+    07-adress  rent
+    Övermaskerat (skulle stå kvar men saknas): 07-kommun, 07-handlaggare
+
+Fall 08: Word → PDF med titel, bokmärken och alt-text, sammanfogad (08_metadata_bokmarken.pdf)
+  original – 08_metadata_bokmarken.pdf: dold men kvar
+    08-pnr   dold men kvar  objekt, strom, metadata:xmp, metadata:info
+    08-namn  dold men kvar  alt_text, objekt, strom, bokmarke, metadata:xmp, metadata:info
+  privera_1.0.0_automatiskt – (ingen fil): ingen utfil
+    08-pnr   ingen utfil
+    08-namn  ingen utfil
+
+Fall 09: Ifyllt formulär och anteckning (09_formular_anteckning.pdf)
+  original – 09_formular_anteckning.pdf: syns
+    09-pnr     syns           objekt, formular, strom, pixlar:sida 1
+    09-namn    dold men kvar  objekt, kommentar
+    09-adress  syns           objekt, formular, pixlar:sida 1
+  privera_1.0.0_automatiskt – 09_formular_anteckning.pdf: rent
+    09-pnr     rent
+    09-namn    rent
+    09-adress  rent
+    Övermaskerat (skulle stå kvar men saknas): 09-kommun, 09-handlaggare
+
+Fall 10: Beskuren bild (10_beskuren_bild.pdf)
+  original – 10_beskuren_bild.pdf: dold men kvar
+    10-pnr     dold men kvar  bilddata:sida 1
+    10-namn    dold men kvar  bilddata:sida 1
+    10-adress  dold men kvar  bilddata:sida 1
+  privera_1.0.0_automatiskt – 10_beskuren_bild.pdf: rent
+    10-pnr     rent
+    10-namn    rent
+    10-adress  rent
+    Övermaskerat (skulle stå kvar men saknas): 10-handlaggare
+
+Fall 11: Spårade ändringar och kommentar (11_sparade_andringar_kommentar.docx)
+  original – 11_sparade_andringar_kommentar.docx: dold men kvar
+    11-pnr   dold men kvar  word:sparad_andring, word:ovrigt:word/document.xml
+    11-namn  dold men kvar  word:sparad_andring, word:ovrigt:word/document.xml, word:kommentar
+  privera_1.0.0_automatiskt – 11_sparade_andringar_kommentar.docx: rent
+    11-pnr   rent
+    11-namn  rent
+    Övermaskerat (skulle stå kvar men saknas): 11-kommun, 11-handlaggare
+
+Fall 12: Mall med sidhuvud, dold text och fotnot (12_mall_sidhuvud_dold_text_fotnot.docx)
+  original – 12_mall_sidhuvud_dold_text_fotnot.docx: syns
+    12-pnr       dold men kvar  word:dold_text, word:ovrigt:word/document.xml
+    12-namn      syns           word:sidhuvud, word:ovrigt:word/header2.xml, word:egenskaper
+    12-adress    syns           word:fotnot, word:ovrigt:word/footnotes.xml
+    12-b-namn    syns           word:sidhuvud, word:ovrigt:word/footer2.xml
+    12-b-adress  syns           word:sidhuvud, word:ovrigt:word/footer2.xml
+  privera_1.0.0_automatiskt – 12_mall_sidhuvud_dold_text_fotnot.docx: rent
+    12-pnr       rent
+    12-namn      rent
+    12-adress    rent
+    12-b-namn    rent
+    12-b-adress  rent
+    Övermaskerat (skulle stå kvar men saknas): 12-kommun, 12-handlaggare
+
+Fall 13: Skärmdump och foto med GPS-data inklistrade (13_skarmdump_foto_gps.docx)
+  original – 13_skarmdump_foto_gps.docx: syns
+    13-pnr     syns           word:bild:word/media/image1.png
+    13-namn    dold men kvar  word:ovrigt:word/media/image2.jpg, word:exif:word/media/image2.jpg
+    13-adress  dold men kvar  word:exif:word/media/image2.jpg
+  privera_1.0.0_automatiskt – 13_skarmdump_foto_gps.docx: rent
+    13-pnr     rent
+    13-namn    rent
+    13-adress  rent
+    Övermaskerat (skulle stå kvar men saknas): 13-kommun, 13-handlaggare
+
+Fall 14: Svart överstrykning och svart teckenfärg (14_svart_overstrykning.docx)
+  original – 14_svart_overstrykning.docx: syns
+    14-pnr   syns           word:brodtext, word:ovrigt:word/document.xml
+    14-namn  syns           word:brodtext, word:ovrigt:word/document.xml
+  privera_1.0.0_automatiskt – 14_svart_overstrykning.docx: rent
+    14-pnr   rent
+    14-namn  rent
+    Övermaskerat (skulle stå kvar men saknas): 14-handlaggare
+
+Fall 15: Redigering markerad men aldrig tillämpad (15_redigering_ej_tillampad.pdf)
+  original – 15_redigering_ej_tillampad.pdf: syns
+    15-pnr     syns           text:sida 1
+    15-namn    syns           text:sida 1
+    15-adress  syns           text:sida 1
+  privera_1.0.0_automatiskt – 15_redigering_ej_tillampad.pdf: rent
+    15-pnr     rent
+    15-namn    rent
+    15-adress  rent
+    Övermaskerat (skulle stå kvar men saknas): 15-kommun, 15-handlaggare
+
+Fall 16: E-post utskriven till PDF (16_epost_utskrift.pdf)
+  original – 16_epost_utskrift.pdf: syns
+    16-namn     syns           text:sida 1
+    16-epost    syns           text:sida 1
+    16-pnr      syns           text:sida 1
+    16-telefon  syns           text:sida 1
+    16-b-namn   syns           text:sida 1
+    16-b-epost  syns           text:sida 1
+  privera_1.0.0_automatiskt – 16_epost_utskrift.pdf: rent
+    16-namn     rent
+    16-epost    rent
+    16-pnr      rent
+    16-telefon  rent
+    16-b-namn   rent
+    16-b-epost  rent
+    Övermaskerat (skulle stå kvar men saknas): 16-kommun, 16-handlaggare
+
+Fall 17: Dokument från ärendesystemets mall (17_arendesystemets_mall.docx)
+  original – 17_arendesystemets_mall.docx: syns
+    17-pnr      syns           word:brodtext, word:falt, word:ovrigt:word/document.xml, word:sidhuvud, word:ovrigt:word/header2.xml, word:customxml, word:egenskaper
+    17-namn     syns           word:brodtext, word:falt, word:ovrigt:word/document.xml, word:customxml
+    17-adress   dold men kvar  word:customxml
+    17-telefon  dold men kvar  word:customxml
+  privera_1.0.0_automatiskt – 17_arendesystemets_mall.docx: rent
+    17-pnr      rent
+    17-namn     rent
+    17-adress   rent
+    17-telefon  rent
+    Övermaskerat (skulle stå kvar men saknas): 17-kommun, 17-handlaggare
+
+Fall 18: Roterad och sned skanning (18_roterad_sned_skanning.pdf)
+  original – 18_roterad_sned_skanning.pdf: syns
+    18-pnr     syns           text:sida 1, strom
+    18-namn    syns           text:sida 1, strom
+    18-adress  syns           text:sida 1
+  privera_1.0.0_automatiskt – 18_roterad_sned_skanning.pdf: rent
+    18-pnr     rent  (rent bygger bara på att Tesseract inte hittade uppgiften där den läste, i sidor så som de visas och i bilder; text eller kurvor under en ruta syns inte för Tesseract)
+    18-namn    rent  (rent bygger bara på att Tesseract inte hittade uppgiften där den läste, i sidor så som de visas och i bilder; text eller kurvor under en ruta syns inte för Tesseract)
+    18-adress  rent  (rent bygger bara på att Tesseract inte hittade uppgiften där den läste, i sidor så som de visas och i bilder; text eller kurvor under en ruta syns inte för Tesseract)
+    Övermaskerat (skulle stå kvar men saknas): 18-kommun, 18-handlaggare
+    Ingen sökbar text i filen.
+
+Fall 19: Handskriven namnteckning på skannat beslut (19_handskriven_namnteckning.pdf)
+  original – 19_handskriven_namnteckning.pdf: syns
+    19-pnr   syns           pixlar:sida 1
+    19-namn  syns           pixlar:sida 1
+  privera_1.0.0_automatiskt – 19_handskriven_namnteckning.pdf: syns
+    19-pnr   rent  (rent bygger bara på att Tesseract inte hittade uppgiften där den läste, i sidor så som de visas och i bilder; text eller kurvor under en ruta syns inte för Tesseract)
+    19-namn  syns           pixlar:sida 1
+    Övermaskerat (skulle stå kvar men saknas): 19-kommun, 19-handlaggare

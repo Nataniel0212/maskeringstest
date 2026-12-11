@@ -1,0 +1,18 @@
+# Paketen som bygget av testfilerna (bygg/) använder direkt. Hela miljön för bygget och proven,
+# med kontrollens paket (kontroll/requirements-dev.txt), alla beroenden och pip, setuptools och
+# wheel, är låst med hashar i requirements-lock.txt, och den installeras så:
+#
+#   python -m venv .venv
+#   .venv\Scripts\python -m pip install --require-hashes -r requirements-lock.txt
+#
+# requirements-lock.txt görs om ur den här filen och kontroll/requirements-dev.txt med pip-compile
+# (kommandot står överst i den; på Windows skriver pip-compile CRLF, gör om till LF så att
+# SHA256SUMS stämmer). Versionerna är de som användes på byggdatorn (Windows 11,
+# CPython 3.12) 2026-12-09. Bygget kräver dessutom Word 16 (styrs via pywin32) och Microsoft Edge
+# (utskrift till PDF).
+reportlab==5.1.3
+pyHanko==0.38.2
+cryptography==51.0.1
+pywin32==312; sys_platform == "win32"
+pip-tools==7.7.0
+Markdown==3.11.4

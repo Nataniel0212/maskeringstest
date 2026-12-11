@@ -1,0 +1,197 @@
+{
+  "kalla": "https://skatteverket.entryscape.net/rowstore/dataset/b4de7df7-63c0-4e7e-bb59-1f156a591763",
+  "kontrollerat": "2026-12-09",
+  "beskrivning": "Skatteverkets testpersonnummer. Varje nummer är kontrollerat mot datamängden med ?testpersonnummer=<nummer>; resultCount 1 betyder att numret finns.",
+  "kontroller": {
+    "positiv": {
+      "testpersonnummer": "189001019802",
+      "resultCount": 1
+    },
+    "negativ": {
+      "testpersonnummer": "197909212389",
+      "resultCount": 0
+    }
+  },
+  "nummer": [
+    {
+      "testpersonnummer": "195401124069",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "195002281839",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "195511082660",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "196503143254",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "197601152387",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "197701172392",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "197909232386",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "198012232396",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "198212192382",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "198412132394",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "198612102387",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "198812262395",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "199011162725",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "199211302394",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "199412072382",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "199612112392",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "199812222389",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "200008132391",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "200208302380",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "200409192390",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "195109081868",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "195711212893",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "196108283166",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "196612312394",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "197109259288",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "195307092691",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "195407052561",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "195910192631",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "196304213389",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "196902209292",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "197501149285",
+      "resultCount": 1,
+      "ursprung": "kandidat"
+    },
+    {
+      "testpersonnummer": "197909212388",
+      "resultCount": 1,
+      "ursprung": "demo"
+    },
+    {
+      "testpersonnummer": "198612102395",
+      "resultCount": 1,
+      "ursprung": "demo"
+    },
+    {
+      "testpersonnummer": "198612092380",
+      "resultCount": 1,
+      "ursprung": "demo"
+    },
+    {
+      "testpersonnummer": "199011162964",
+      "resultCount": 1,
+      "ursprung": "demo"
+    },
+    {
+      "testpersonnummer": "197909222387",
+      "resultCount": 1,
+      "ursprung": "demo"
+    }
+  ]
+}

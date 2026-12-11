@@ -1,0 +1,11 @@
+{
+  "_om": "Handgreppen i körningen med handgrepp, per fall. Sidor räknas från 0 och rutor anges i PDF-punkter med origo nere till vänster (som i kontroll/facit.json). Se KORNING.md.",
+  "08": {
+    "beskrivning": "Exporten vägrades i den automatiska körningen (stoppkod LACKKONTROLL): ordet \"Ledsagarservice\" hade tagits för ett namn, och det står fler gånger på sidan än maskeringen täckte. Handgrepp: kryssa ur fyndet \"Ledsagarservice\" i fyndlistan (det är inget namn) och exportera igen.",
+    "kryssa_ur": ["Ledsagarservice"]
+  },
+  "19": {
+    "beskrivning": "Den handskrivna namnteckningen hittas inte automatiskt. Handgrepp: rita en ruta (Markera) över namnteckningen på sidan 1 och exportera.",
+    "rutor": [{"sida": 0, "ruta": [79.0, 276.0, 313.0, 347.5]}]
+  }
+}

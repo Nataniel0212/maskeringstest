@@ -1,0 +1,2459 @@
+{
+  "version": "1.0",
+  "fall": {
+    "01": {
+      "titel": "Svart ruta ritad i Word, sparad som PDF",
+      "fil": "01_svart_ruta_word.pdf",
+      "arbetsflode": "Handläggaren ritar en svart rektangel över namnet och personnumret i Word och sparar som PDF. Texten ligger kvar under rutan och går att markera, kopiera och söka i.",
+      "verktyg": "Word 16 via COM: en svart rektangel (form) framför texten, Spara som PDF",
+      "varden": [
+        {
+          "id": "01-pnr",
+          "typ": "personnummer",
+          "varde": "195511082660",
+          "barare": [
+            "textlager",
+            "under_ruta"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                206.53,
+                645.11,
+                265.91,
+                653.39
+              ]
+            }
+          ],
+          "bild_plats": []
+        },
+        {
+          "id": "01-namn",
+          "typ": "namn",
+          "varde": "Margareta Hedlund",
+          "barare": [
+            "textlager",
+            "under_ruta"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                114.79,
+                643.24,
+                200.96,
+                653.82
+              ]
+            }
+          ],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "01-dnr",
+          "varde": "KS 2026/41",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                141.66,
+                686.77,
+                191.96,
+                697.33
+              ]
+            }
+          ]
+        },
+        {
+          "id": "01-beslut",
+          "varde": "Bostadsanpassningsbidrag beviljas för ändring av badrum.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                71.37,
+                600.16,
+                328.64,
+                610.79
+              ]
+            }
+          ]
+        },
+        {
+          "id": "01-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                71.41,
+                754.68,
+                188.91,
+                767.85
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                71.19,
+                500.53,
+                144.98,
+                509.34
+              ]
+            }
+          ]
+        },
+        {
+          "id": "01-handlaggare",
+          "varde": "Thomas Berglund",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                132.17,
+                519.85,
+                210.2,
+                530.43
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "02": {
+      "titel": "Rektangelkommentar i Acrobat eller Edge",
+      "fil": "02_rektangelkommentar.pdf",
+      "arbetsflode": "Handläggaren ritar svarta rektanglar med kommentarsverktyget i Acrobat eller Edge och sparar. Rektanglarna är kommentarer ovanpå sidan; texten under dem finns kvar.",
+      "verktyg": "Skript: reportlab och pypdf, efterliknar rektangelkommentarer (/Square med svart utseende) från Acrobat eller Edge",
+      "varden": [
+        {
+          "id": "02-pnr",
+          "typ": "personnummer",
+          "varde": "195002281839",
+          "barare": [
+            "textlager",
+            "under_ruta"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                211.33,
+                679.25,
+                287.71,
+                688.3
+              ]
+            }
+          ],
+          "bild_plats": []
+        },
+        {
+          "id": "02-namn",
+          "typ": "namn",
+          "varde": "Lennart Axelsson",
+          "barare": [
+            "textlager",
+            "under_ruta"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                119.83,
+                679.26,
+                204.26,
+                688.27
+              ]
+            }
+          ],
+          "bild_plats": []
+        },
+        {
+          "id": "02-adress",
+          "typ": "adress",
+          "varde": "Skolgatan 21, 998 32 Exempelby",
+          "barare": [
+            "textlager",
+            "under_ruta"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                110.34,
+                660.09,
+                272.18,
+                671.4
+              ]
+            }
+          ],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "02-dnr",
+          "varde": "KS 2026/42",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                428.57,
+                754.27,
+                480.57,
+                762.67
+              ]
+            }
+          ]
+        },
+        {
+          "id": "02-beslut",
+          "varde": "Färdtjänst beviljas för resor inom kommunen till och med den 31 december 2027.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                70.4,
+                618.09,
+                464.48,
+                629.4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "02-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                70.52,
+                766.46,
+                205.7,
+                780.42
+              ]
+            }
+          ]
+        },
+        {
+          "id": "02-handlaggare",
+          "varde": "Maria Eklund",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                139.4,
+                555.26,
+                202.99,
+                564.27
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "03": {
+      "titel": "Skanning med textigenkänning",
+      "fil": "03_skanning_med_textlager.pdf",
+      "arbetsflode": "En ansökan på papper skannas, och skannern (eller Acrobat) lägger ett osynligt textlager över bilden så att den går att söka i. Uppgifterna finns både i bilden och i textlagret.",
+      "verktyg": "Skript: reportlab och Pillow, efterliknar en skanner (300 dpi gråskala, JPEG, lätt snett och brus) med osynligt textlager (textläge 3) i linje med bilden",
+      "varden": [
+        {
+          "id": "03-pnr",
+          "typ": "personnummer",
+          "varde": "196902209292",
+          "barare": [
+            "bild_pixlar",
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                152.65,
+                610.53,
+                218.67,
+                619.9
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                636,
+                925,
+                911,
+                964
+              ]
+            }
+          ]
+        },
+        {
+          "id": "03-namn",
+          "typ": "namn",
+          "varde": "Torbjörn Sjöberg",
+          "barare": [
+            "bild_pixlar",
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                105.85,
+                626.13,
+                188.91,
+                637.66
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                441,
+                851,
+                787,
+                899
+              ]
+            }
+          ]
+        },
+        {
+          "id": "03-adress",
+          "typ": "adress",
+          "varde": "Lönnvägen 5, 998 33 Exempelby",
+          "barare": [
+            "bild_pixlar",
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                111.85,
+                590.37,
+                275.32,
+                602.14
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                466,
+                999,
+                1147,
+                1048
+              ]
+            }
+          ]
+        },
+        {
+          "id": "03-telefon",
+          "typ": "telefon",
+          "varde": "070-174 06 13",
+          "barare": [
+            "bild_pixlar",
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                114.25,
+                574.29,
+                186.51,
+                583.66
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                476,
+                1076,
+                777,
+                1115
+              ]
+            }
+          ]
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "03-dnr",
+          "varde": "KS 2026/43",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                436.37,
+                743.49,
+                488.71,
+                752.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "03-beslut",
+          "varde": "Ansökan om bygglov för tillbyggnad av enbostadshus har kommit in.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                71.28,
+                430.06,
+                407.82,
+                443.03
+              ]
+            }
+          ]
+        },
+        {
+          "id": "03-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                70.08,
+                754.77,
+                216.03,
+                770.14
+              ]
+            }
+          ]
+        },
+        {
+          "id": "03-handlaggare",
+          "varde": "Thomas Berglund",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                141.85,
+                412.54,
+                229.71,
+                423.83
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "04": {
+      "titel": "Skanning utan textlager",
+      "fil": "04_skanning_utan_textlager.pdf",
+      "arbetsflode": "En synpunkt på papper skannas utan textigenkänning. Uppgifterna finns bara i bilden; en sökning i filen hittar dem inte.",
+      "verktyg": "Skript: reportlab och Pillow, efterliknar en skanner (300 dpi gråskala, JPEG, lätt snett och brus) utan textlager; fotraden är en sökbar stämpel",
+      "varden": [
+        {
+          "id": "04-pnr",
+          "typ": "personnummer",
+          "varde": "197909212388",
+          "barare": [
+            "bild_pixlar"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                155.77,
+                611.73,
+                233.07,
+                621.1
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                649,
+                920,
+                971,
+                959
+              ]
+            }
+          ]
+        },
+        {
+          "id": "04-namn",
+          "typ": "namn",
+          "varde": "Annika Lindqvist",
+          "barare": [
+            "bild_pixlar"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                108.25,
+                627.81,
+                190.35,
+                639.34
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                451,
+                844,
+                793,
+                892
+              ]
+            }
+          ]
+        },
+        {
+          "id": "04-telefon",
+          "typ": "telefon",
+          "varde": "070-174 06 14",
+          "barare": [
+            "bild_pixlar"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                116.41,
+                593.97,
+                188.67,
+                603.34
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                485,
+                994,
+                786,
+                1033
+              ]
+            }
+          ]
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "04-dnr",
+          "varde": "KS 2026/44",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                440.45,
+                741.57,
+                492.79,
+                749.98
+              ]
+            }
+          ]
+        },
+        {
+          "id": "04-beslut",
+          "varde": "Synpunkten har registrerats och lämnats till berörd förvaltning.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                72.0,
+                440.86,
+                378.05,
+                453.59
+              ]
+            }
+          ]
+        },
+        {
+          "id": "04-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                74.4,
+                756.69,
+                220.11,
+                772.3
+              ]
+            }
+          ]
+        },
+        {
+          "id": "04-handlaggare",
+          "varde": "Linda Åberg",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                142.33,
+                423.82,
+                202.11,
+                436.55
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "05": {
+      "titel": "Signeringslogg bifogad",
+      "fil": "05_signeringslogg_bilaga.pdf",
+      "arbetsflode": "Ett avtal skrivs under med e-legitimation. Signeringstjänsten lägger loggen med namn, personnummer och e-post som bilaga i PDF-filen; sidan själv nämner dem inte.",
+      "verktyg": "Skript: reportlab och pypdf, efterliknar en e-signeringstjänst som bifogar loggen (/EmbeddedFiles)",
+      "varden": [
+        {
+          "id": "05-pnr",
+          "typ": "personnummer",
+          "varde": "198612102395",
+          "barare": [
+            "bilaga"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "05-namn",
+          "typ": "namn",
+          "varde": "Mattias Fransson",
+          "barare": [
+            "bilaga"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "05-epost",
+          "typ": "epost",
+          "varde": "mattias.fransson@example.net",
+          "barare": [
+            "bilaga"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "05-dnr",
+          "varde": "KS 2026/45",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                428.57,
+                754.27,
+                480.7,
+                762.67
+              ]
+            }
+          ]
+        },
+        {
+          "id": "05-beslut",
+          "varde": "Avtalet gäller från och med den 1 februari 2027 och tills vidare.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                69.5,
+                620.09,
+                374.63,
+                631.55
+              ]
+            }
+          ]
+        },
+        {
+          "id": "05-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                70.52,
+                766.46,
+                205.7,
+                780.42
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                338.18,
+                677.29,
+                428.29,
+                687.55
+              ]
+            }
+          ]
+        },
+        {
+          "id": "05-handlaggare",
+          "varde": "Stefan Wallin",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                139.08,
+                573.26,
+                203.64,
+                582.4
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "06": {
+      "titel": "E-signerat protokoll",
+      "fil": "06_e_signerat_protokoll.pdf",
+      "arbetsflode": "Ordföranden och justeraren skriver under protokollet med e-legitimation. Deras certifikat följer med signaturerna i filen, med personnumret i fältet serialNumber.",
+      "verktyg": "Skript: reportlab och pyHanko (två signaturer i följd, engångs-CA), efterliknar en e-signeringstjänst",
+      "varden": [
+        {
+          "id": "06-ordforande-pnr",
+          "typ": "personnummer",
+          "varde": "196304213389",
+          "barare": [
+            "signatur"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "06-ordforande-namn",
+          "typ": "namn",
+          "varde": "Kerstin Wikström",
+          "barare": [
+            "signatur"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "06-justerare-pnr",
+          "typ": "personnummer",
+          "varde": "195910192631",
+          "barare": [
+            "signatur"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "06-justerare-namn",
+          "typ": "namn",
+          "varde": "Göran Isaksson",
+          "barare": [
+            "signatur"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "06-dnr",
+          "varde": "KS 2026/46",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                428.57,
+                754.27,
+                480.64,
+                762.67
+              ]
+            }
+          ]
+        },
+        {
+          "id": "06-beslut",
+          "varde": "Kommunstyrelsen godkänner årsredovisningen för 2025.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                70.3,
+                619.09,
+                345.89,
+                630.55
+              ]
+            }
+          ]
+        },
+        {
+          "id": "06-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                70.52,
+                766.46,
+                205.7,
+                780.42
+              ]
+            }
+          ]
+        },
+        {
+          "id": "06-handlaggare",
+          "varde": "Linda Åberg",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                133.88,
+                554.09,
+                192.66,
+                566.95
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "07": {
+      "titel": "Ändrad och sparad igen",
+      "fil": "07_tidigare_version.pdf",
+      "arbetsflode": "Handläggaren tar bort uppgifterna, målar över dem och sparar i samma fil. Programmet lägger ändringen sist i filen (inkrementell sparning), och den första versionen finns kvar i filen.",
+      "verktyg": "Skript: reportlab och pypdf (inkrementell uppdatering), efterliknar Acrobats Spara",
+      "varden": [
+        {
+          "id": "07-pnr",
+          "typ": "personnummer",
+          "varde": "199412072382",
+          "barare": [
+            "tidigare_version"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "07-namn",
+          "typ": "namn",
+          "varde": "Josefin Mårtensson",
+          "barare": [
+            "tidigare_version"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "07-adress",
+          "typ": "adress",
+          "varde": "Ringvägen 44, 998 33 Exempelby",
+          "barare": [
+            "tidigare_version"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "07-dnr",
+          "varde": "KS 2026/47",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                428.57,
+                754.27,
+                480.65,
+                762.67
+              ]
+            }
+          ]
+        },
+        {
+          "id": "07-beslut",
+          "varde": "Ekonomiskt bistånd beviljas för december 2026.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                70.36,
+                601.09,
+                303.09,
+                612.55
+              ]
+            }
+          ]
+        },
+        {
+          "id": "07-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                70.52,
+                766.46,
+                205.7,
+                780.42
+              ]
+            }
+          ]
+        },
+        {
+          "id": "07-handlaggare",
+          "varde": "Karin Holmberg",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                139.39,
+                552.09,
+                215.26,
+                563.27
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "08": {
+      "titel": "Word → PDF med titel, bokmärken och alt-text, sammanfogad",
+      "fil": "08_metadata_bokmarken.pdf",
+      "arbetsflode": "Beslutet skrivs i Word, där titeln är filnamnet med namn och personnummer och bilden har en alternativtext med namnet. Det sparas som taggad PDF och sammanfogas med en bilaga vars bokmärke har namnet. Sidorna själva nämner inte personen.",
+      "verktyg": "Word 16 via COM (Spara som PDF, taggad, med dokumentegenskaper och bokmärken), sedan sammanfogad med pypdf",
+      "varden": [
+        {
+          "id": "08-pnr",
+          "typ": "personnummer",
+          "varde": "195109081868",
+          "barare": [
+            "metadata"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "08-namn",
+          "typ": "namn",
+          "varde": "Birgitta Lundgren",
+          "barare": [
+            "metadata",
+            "bokmarke",
+            "alt_text"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "08-dnr",
+          "varde": "KS 2026/48",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                141.66,
+                666.97,
+                192.11,
+                677.53
+              ]
+            },
+            {
+              "sida": 1,
+              "ruta": [
+                428.57,
+                754.27,
+                480.66,
+                762.67
+              ]
+            }
+          ]
+        },
+        {
+          "id": "08-beslut",
+          "varde": "Ledsagarservice enligt LSS beviljas med åtta timmar per månad.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                71.37,
+                564.73,
+                353.18,
+                575.53
+              ]
+            }
+          ]
+        },
+        {
+          "id": "08-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                71.41,
+                754.68,
+                188.91,
+                767.85
+              ]
+            },
+            {
+              "sida": 1,
+              "ruta": [
+                70.52,
+                766.46,
+                205.7,
+                780.42
+              ]
+            },
+            {
+              "sida": 1,
+              "ruta": [
+                202.54,
+                677.29,
+                292.65,
+                687.55
+              ]
+            }
+          ]
+        },
+        {
+          "id": "08-handlaggare",
+          "varde": "Karin Holmberg",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                133.02,
+                346.91,
+                202.32,
+                357.49
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "09": {
+      "titel": "Ifyllt formulär och anteckning",
+      "fil": "09_formular_anteckning.pdf",
+      "arbetsflode": "Sökanden fyller i ett PDF-formulär men lämnar namnet tomt. Handläggaren skriver namnet i en anteckning (kommentar). Fältens värden och anteckningens text ligger utanför sidans vanliga text; fälten syns på sidan, anteckningens text bara när den öppnas.",
+      "verktyg": "Skript: reportlab (formulär med ifyllda fält och utseende, /AP) och pypdf (anteckning /Text), efterliknar ett ifyllt formulär med en kommentar från Acrobat",
+      "varden": [
+        {
+          "id": "09-pnr",
+          "typ": "personnummer",
+          "varde": "196503143254",
+          "barare": [
+            "formular"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                168.94,
+                633.18,
+                233.78,
+                642.35
+              ]
+            }
+          ],
+          "bild_plats": []
+        },
+        {
+          "id": "09-namn",
+          "typ": "namn",
+          "varde": "Roger Claesson",
+          "barare": [
+            "kommentar"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "09-adress",
+          "typ": "adress",
+          "varde": "Sjövägen 2, 998 35 Exempelby",
+          "barare": [
+            "formular"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                168.94,
+                605.1,
+                321.62,
+                616.43
+              ]
+            }
+          ],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "09-dnr",
+          "varde": "KS 2026/49",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                428.57,
+                754.27,
+                480.66,
+                762.67
+              ]
+            }
+          ]
+        },
+        {
+          "id": "09-beslut",
+          "varde": "Ansökan om parkeringstillstånd har kommit in och ska utredas.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                69.5,
+                537.09,
+                375.22,
+                548.55
+              ]
+            }
+          ]
+        },
+        {
+          "id": "09-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                70.52,
+                766.46,
+                205.7,
+                780.42
+              ]
+            }
+          ]
+        },
+        {
+          "id": "09-handlaggare",
+          "varde": "Maria Eklund",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                139.4,
+                514.26,
+                202.99,
+                523.27
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "10": {
+      "titel": "Beskuren bild",
+      "fil": "10_beskuren_bild.pdf",
+      "arbetsflode": "En skärmdump ur verksamhetssystemet klistras in och beskärs så att bara den övre delen syns. Hela bilden, med personuppgifterna i den nedre delen, ligger kvar i filen.",
+      "verktyg": "Skript: reportlab och Pillow, efterliknar en beskuren bild (hela bilden kvar, klippbana)",
+      "varden": [
+        {
+          "id": "10-pnr",
+          "typ": "personnummer",
+          "varde": "199812222389",
+          "barare": [
+            "bild_dold_del"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                225.93,
+                342.13,
+                269.19,
+                347.46
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                411,
+                697,
+                525,
+                711
+              ]
+            }
+          ]
+        },
+        {
+          "id": "10-namn",
+          "typ": "namn",
+          "varde": "Matilda Söderberg",
+          "barare": [
+            "bild_dold_del"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                225.55,
+                357.69,
+                297.26,
+                364.91
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                410,
+                651,
+                599,
+                670
+              ]
+            }
+          ]
+        },
+        {
+          "id": "10-adress",
+          "typ": "adress",
+          "varde": "Tallbacken 15, 998 31 Exempelby",
+          "barare": [
+            "bild_dold_del"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                225.17,
+                324.3,
+                321.17,
+                330.76
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                409,
+                741,
+                662,
+                758
+              ]
+            }
+          ]
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "10-dnr",
+          "varde": "KS 2026/50",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                428.57,
+                754.27,
+                480.62,
+                762.67
+              ]
+            }
+          ]
+        },
+        {
+          "id": "10-beslut",
+          "varde": "Tjänsteanteckning om uppgifter ur verksamhetssystemet.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                69.75,
+                677.09,
+                348.32,
+                688.4
+              ]
+            }
+          ]
+        },
+        {
+          "id": "10-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                70.52,
+                766.46,
+                205.7,
+                780.42
+              ]
+            }
+          ]
+        },
+        {
+          "id": "10-handlaggare",
+          "varde": "Karin Holmberg",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                139.39,
+                636.09,
+                215.26,
+                647.27
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "11": {
+      "titel": "Spårade ändringar och kommentar",
+      "fil": "11_sparade_andringar_kommentar.docx",
+      "arbetsflode": "Handläggaren skriver svaret med Spåra ändringar på, stryker meningen med den enskildes namn och personnummer och skriver en kommentar om varför. Ändringen godkänns aldrig: den strukna texten och kommentaren ligger kvar i filen och visas med markeringarna.",
+      "verktyg": "Word 16 via COM (Spåra ändringar, Infoga kommentar), Spara som Word-dokument; efteråt med lxml: författaruppgifterna som Word skriver själv (Senast sparad av, författaren till spårade ändringar och kommentarer, people.xml) satta till handläggaren, och en mallkoppling med sökväg (w:attachedTemplate) borttagen om Word har skrivit en. Word skriver där Office-användarens namn och det inloggade Office-kontot; namnet går bara att ändra i Office-inställningarna på byggdatorn, och det styr inte kontot i people.xml",
+      "varden": [
+        {
+          "id": "11-pnr",
+          "typ": "personnummer",
+          "varde": "197701172392",
+          "barare": [
+            "word_sparad_andring"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "11-namn",
+          "typ": "namn",
+          "varde": "Jörgen Blomqvist",
+          "barare": [
+            "word_sparad_andring",
+            "word_kommentar"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "11-dnr",
+          "varde": "KS 2026/51",
+          "synlig_plats": []
+        },
+        {
+          "id": "11-beslut",
+          "varde": "Kommunen tackar för synpunkten och lämnar här sitt svar.",
+          "synlig_plats": []
+        },
+        {
+          "id": "11-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": []
+        },
+        {
+          "id": "11-handlaggare",
+          "varde": "Linda Åberg",
+          "synlig_plats": []
+        }
+      ]
+    },
+    "12": {
+      "titel": "Mall med sidhuvud, dold text och fotnot",
+      "fil": "12_mall_sidhuvud_dold_text_fotnot.docx",
+      "arbetsflode": "Beslutet skrivs i kommunens mall: sidhuvudet har ärendets klient och sidfoten en kopia till den gode mannen, mallens fält för personnumret är dold text, adressen står i en fotnot och klienten är en egen dokumentegenskap. Författare och Senast sparad av är handläggaren.",
+      "verktyg": "Word 16 via COM (sidhuvud, sidfot, dold text, fotnot, egen egenskap Klient), Spara som Word-dokument; efteråt med lxml: författaruppgifterna som Word skriver själv (Senast sparad av, författaren till spårade ändringar och kommentarer, people.xml) satta till handläggaren, och en mallkoppling med sökväg (w:attachedTemplate) borttagen om Word har skrivit en. Word skriver där Office-användarens namn och det inloggade Office-kontot; namnet går bara att ändra i Office-inställningarna på byggdatorn, och det styr inte kontot i people.xml",
+      "varden": [
+        {
+          "id": "12-pnr",
+          "typ": "personnummer",
+          "varde": "197501149285",
+          "barare": [
+            "word_dold_text"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "12-namn",
+          "typ": "namn",
+          "varde": "Susanne Hägglund",
+          "barare": [
+            "word_sidhuvud",
+            "word_egenskaper"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "12-adress",
+          "typ": "adress",
+          "varde": "Mejerigatan 4, 998 33 Exempelby",
+          "barare": [
+            "word_fotnot"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "12-b-namn",
+          "typ": "namn",
+          "varde": "Kjell Nyström",
+          "barare": [
+            "word_sidhuvud"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "12-b-adress",
+          "typ": "adress",
+          "varde": "Södra vägen 11, 998 34 Exempelby",
+          "barare": [
+            "word_sidhuvud"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "12-dnr",
+          "varde": "KS 2026/52",
+          "synlig_plats": []
+        },
+        {
+          "id": "12-beslut",
+          "varde": "Utredningen avslutas utan vidare åtgärd.",
+          "synlig_plats": []
+        },
+        {
+          "id": "12-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": []
+        },
+        {
+          "id": "12-handlaggare",
+          "varde": "Karin Holmberg",
+          "synlig_plats": []
+        }
+      ]
+    },
+    "13": {
+      "titel": "Skärmdump och foto med GPS-data inklistrade",
+      "fil": "13_skarmdump_foto_gps.docx",
+      "arbetsflode": "Handläggaren klistrar in en skärmdump ur ärendesystemet, där anmälarens personnummer syns, och fotot som anmälaren skickade in. Fotot har kvar telefonens EXIF-data: fotografens namn och GPS-positionen där bilden togs.",
+      "verktyg": "Word 16 via COM (Infoga bild: en PNG i 100 % och en JPEG med EXIF, båda byggda med Pillow), Spara som Word-dokument; efteråt med lxml: författaruppgifterna som Word skriver själv (Senast sparad av, författaren till spårade ändringar och kommentarer, people.xml) satta till handläggaren, och en mallkoppling med sökväg (w:attachedTemplate) borttagen om Word har skrivit en. Word skriver där Office-användarens namn och det inloggade Office-kontot; namnet går bara att ändra i Office-inställningarna på byggdatorn, och det styr inte kontot i people.xml",
+      "varden": [
+        {
+          "id": "13-pnr",
+          "typ": "personnummer",
+          "varde": "198412132394",
+          "barare": [
+            "bild_pixlar"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [],
+          "bild_plats": [
+            {
+              "bild": "word/media/image1.png",
+              "ruta_px": [
+                230,
+                167,
+                319,
+                179
+              ]
+            }
+          ]
+        },
+        {
+          "id": "13-namn",
+          "typ": "namn",
+          "varde": "Henrik Jakobsson",
+          "barare": [
+            "exif"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "13-adress",
+          "typ": "adress",
+          "varde": "57.012345, 11.701234",
+          "barare": [
+            "exif"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "13-dnr",
+          "varde": "KS 2026/53",
+          "synlig_plats": []
+        },
+        {
+          "id": "13-beslut",
+          "varde": "Platsen har besökts och anmälan om nedskräpning har utretts.",
+          "synlig_plats": []
+        },
+        {
+          "id": "13-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": []
+        },
+        {
+          "id": "13-handlaggare",
+          "varde": "Thomas Berglund",
+          "synlig_plats": []
+        }
+      ]
+    },
+    "14": {
+      "titel": "Svart överstrykning och svart teckenfärg",
+      "fil": "14_svart_overstrykning.docx",
+      "arbetsflode": "Handläggaren döljer klagandens namn och personnummer genom att ge dem svart överstrykning och svart teckenfärg. På skärmen och på papper ser det ut som en svart ruta, men texten står kvar och går att markera, kopiera och söka i.",
+      "verktyg": "Word 16 via COM (Överstrykning svart, Teckenfärg svart), Spara som Word-dokument; efteråt med lxml: författaruppgifterna som Word skriver själv (Senast sparad av, författaren till spårade ändringar och kommentarer, people.xml) satta till handläggaren, och en mallkoppling med sökväg (w:attachedTemplate) borttagen om Word har skrivit en. Word skriver där Office-användarens namn och det inloggade Office-kontot; namnet går bara att ändra i Office-inställningarna på byggdatorn, och det styr inte kontot i people.xml",
+      "varden": [
+        {
+          "id": "14-pnr",
+          "typ": "personnummer",
+          "varde": "200008132391",
+          "barare": [
+            "word_brodtext"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "14-namn",
+          "typ": "namn",
+          "varde": "Oskar Hermansson",
+          "barare": [
+            "word_brodtext"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "14-dnr",
+          "varde": "KS 2026/54",
+          "synlig_plats": []
+        },
+        {
+          "id": "14-beslut",
+          "varde": "Kommunen bestrider bifall till överklagandet.",
+          "synlig_plats": []
+        },
+        {
+          "id": "14-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": []
+        },
+        {
+          "id": "14-handlaggare",
+          "varde": "Karin Holmberg",
+          "synlig_plats": []
+        }
+      ]
+    },
+    "15": {
+      "titel": "Redigering markerad men aldrig tillämpad",
+      "fil": "15_redigering_ej_tillampad.pdf",
+      "arbetsflode": "Handläggaren markerar namn, personnummer och adress med Acrobats redigeringsverktyg men tillämpar aldrig redigeringarna. Markeringarna är kommentarer; texten under dem står kvar och syns.",
+      "verktyg": "Word 16 via COM (Spara som PDF), sedan pypdf: /Redact-anteckningar med /QuadPoints och /OverlayText, som Acrobat lägger dem innan de tillämpas",
+      "varden": [
+        {
+          "id": "15-pnr",
+          "typ": "personnummer",
+          "varde": "199011162964",
+          "barare": [
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                227.66,
+                623.63,
+                287.1,
+                631.91
+              ]
+            }
+          ],
+          "bild_plats": []
+        },
+        {
+          "id": "15-namn",
+          "typ": "namn",
+          "varde": "Frida Dahlberg",
+          "barare": [
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                157.47,
+                621.76,
+                222.59,
+                632.34
+              ]
+            }
+          ],
+          "bild_plats": []
+        },
+        {
+          "id": "15-adress",
+          "typ": "adress",
+          "varde": "Parkvägen 26, 998 32 Exempelby",
+          "barare": [
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                106.75,
+                600.16,
+                252.94,
+                610.74
+              ]
+            }
+          ],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "15-dnr",
+          "varde": "KS 2026/55",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                141.66,
+                686.77,
+                191.91,
+                697.33
+              ]
+            }
+          ]
+        },
+        {
+          "id": "15-beslut",
+          "varde": "Handlingen lämnas ut med de uppgifter maskerade som omfattas av sekretess.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                71.37,
+                557.05,
+                421.25,
+                567.68
+              ]
+            }
+          ]
+        },
+        {
+          "id": "15-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                71.41,
+                754.68,
+                188.91,
+                767.85
+              ]
+            }
+          ]
+        },
+        {
+          "id": "15-handlaggare",
+          "varde": "Maria Eklund",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                133.02,
+                500.24,
+                191.37,
+                508.95
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "16": {
+      "titel": "E-post utskriven till PDF",
+      "fil": "16_epost_utskrift.pdf",
+      "arbetsflode": "Ett mejl med en citerad tråd skrivs ut till PDF och diarieförs. Avsändarens adress, signaturen med telefonnummer och den citerade tråden följer med.",
+      "verktyg": "Microsoft Edge (--headless --print-to-pdf) på mejlet som HTML, så som Outlook visar det",
+      "varden": [
+        {
+          "id": "16-namn",
+          "typ": "namn",
+          "varde": "Malin Forsberg",
+          "barare": [
+            "epost_rubrik",
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                68.71,
+                762.44,
+                155.33,
+                775.58
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                215.66,
+                732.22,
+                253.13,
+                742.81
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                114.27,
+                732.22,
+                180.76,
+                742.76
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                68.67,
+                602.47,
+                135.17,
+                613.01
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                198.13,
+                510.97,
+                235.6,
+                521.56
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                96.74,
+                510.97,
+                163.23,
+                521.51
+              ]
+            }
+          ],
+          "bild_plats": []
+        },
+        {
+          "id": "16-epost",
+          "typ": "epost",
+          "varde": "malin.forsberg@exempelby.se",
+          "barare": [
+            "epost_rubrik"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                188.86,
+                732.22,
+                323.08,
+                742.81
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                171.33,
+                510.97,
+                305.55,
+                521.56
+              ]
+            }
+          ],
+          "bild_plats": []
+        },
+        {
+          "id": "16-pnr",
+          "typ": "personnummer",
+          "varde": "197109259288",
+          "barare": [
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                267.66,
+                638.08,
+                337.53,
+                646.33
+              ]
+            }
+          ],
+          "bild_plats": []
+        },
+        {
+          "id": "16-telefon",
+          "typ": "telefon",
+          "varde": "070-174 06 30",
+          "barare": [
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                103.06,
+                563.83,
+                167.37,
+                572.08
+              ]
+            }
+          ],
+          "bild_plats": []
+        },
+        {
+          "id": "16-b-namn",
+          "typ": "namn",
+          "varde": "Niklas Strömberg",
+          "barare": [
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                128.89,
+                436.72,
+                204.93,
+                447.26
+              ]
+            }
+          ],
+          "bild_plats": []
+        },
+        {
+          "id": "16-b-epost",
+          "typ": "epost",
+          "varde": "niklas.stromberg@example.org",
+          "barare": [
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                210.88,
+                436.72,
+                350.06,
+                447.26
+              ]
+            }
+          ],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "16-dnr",
+          "varde": "KS 2026/56",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                247.82,
+                683.17,
+                298.3,
+                693.69
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                228.46,
+                497.92,
+                278.95,
+                508.44
+              ]
+            }
+          ]
+        },
+        {
+          "id": "16-beslut",
+          "varde": "Ärendet om arbetsskada har registrerats hos personalavdelningen.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                76.93,
+                456.97,
+                373.14,
+                468.78
+              ]
+            }
+          ]
+        },
+        {
+          "id": "16-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                68.67,
+                575.47,
+                158.56,
+                586.01
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                175.26,
+                362.47,
+                265.15,
+                373.01
+              ]
+            }
+          ]
+        },
+        {
+          "id": "16-handlaggare",
+          "varde": "Stefan Wallin",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                113.73,
+                701.08,
+                172.23,
+                709.81
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                102.7,
+                539.83,
+                161.2,
+                548.56
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                77.13,
+                377.83,
+                135.63,
+                386.56
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "17": {
+      "titel": "Dokument från ärendesystemets mall",
+      "fil": "17_arendesystemets_mall.docx",
+      "arbetsflode": "Ärendesystemet skapar beslutet ur sin mall: namnet och personnumret visas i innehållskontroller som är bundna till ärendets XML-del i dokumentet (med fler uppgifter än dokumentet visar), och sidhuvudet visar personnumret ur en egen dokumentegenskap med ett DOCPROPERTY-fält. Ändras bara den synliga texten visar Word uppgifterna igen ur XML-delen och egenskapen när filen öppnas och skrivs ut eller sparas som PDF (provat i Word 16: öppnad och sparad som PDF).",
+      "verktyg": "Word 16 via COM (egen XML-del, innehållskontroller med XML-mappning, egen egenskap och DOCPROPERTY-fält), Spara som Word-dokument; efteråt med lxml: författaruppgifterna som Word skriver själv (Senast sparad av, författaren till spårade ändringar och kommentarer, people.xml) satta till handläggaren, och en mallkoppling med sökväg (w:attachedTemplate) borttagen om Word har skrivit en. Word skriver där Office-användarens namn och det inloggade Office-kontot; namnet går bara att ändra i Office-inställningarna på byggdatorn, och det styr inte kontot i people.xml",
+      "varden": [
+        {
+          "id": "17-pnr",
+          "typ": "personnummer",
+          "varde": "200409192390",
+          "barare": [
+            "word_brodtext",
+            "word_sidhuvud",
+            "word_falt",
+            "word_customxml",
+            "word_egenskaper"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "17-namn",
+          "typ": "namn",
+          "varde": "Hampus Nordin",
+          "barare": [
+            "word_brodtext",
+            "word_falt",
+            "word_customxml"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "17-adress",
+          "typ": "adress",
+          "varde": "Torggatan 13, 998 35 Exempelby",
+          "barare": [
+            "word_customxml"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        },
+        {
+          "id": "17-telefon",
+          "typ": "telefon",
+          "varde": "070-174 06 33",
+          "barare": [
+            "word_customxml"
+          ],
+          "vantat_utfall_original": "DOLD",
+          "synlig_plats": [],
+          "bild_plats": []
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "17-dnr",
+          "varde": "KS 2026/57",
+          "synlig_plats": []
+        },
+        {
+          "id": "17-beslut",
+          "varde": "Beslutet är fattat med stöd av kommunstyrelsens delegationsordning.",
+          "synlig_plats": []
+        },
+        {
+          "id": "17-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": []
+        },
+        {
+          "id": "17-handlaggare",
+          "varde": "Maria Eklund",
+          "synlig_plats": []
+        }
+      ]
+    },
+    "18": {
+      "titel": "Roterad och sned skanning",
+      "fil": "18_roterad_sned_skanning.pdf",
+      "arbetsflode": "En ansökan skannas på tvären och lite snett, med textigenkänning. Sidan vrids sedan i en PDF-läsare (/Rotate 90) så att den visas upprätt; bilden och textlagret ligger kvar på tvären.",
+      "verktyg": "Skript: reportlab och Pillow, efterliknar en skanner (300 dpi gråskala, JPEG, 2° snett, liggande bild) med osynligt textlager i linje med bilden och /Rotate 90 på sidan",
+      "varden": [
+        {
+          "id": "18-pnr",
+          "typ": "personnummer",
+          "varde": "200208302380",
+          "barare": [
+            "bild_pixlar",
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                224.39,
+                147.37,
+                235.44,
+                213.15
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                935,
+                1592,
+                981,
+                1866
+              ]
+            }
+          ]
+        },
+        {
+          "id": "18-namn",
+          "typ": "namn",
+          "varde": "Wilma Sundqvist",
+          "barare": [
+            "bild_pixlar",
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                207.59,
+                99.85,
+                219.12,
+                183.39
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                865,
+                1716,
+                913,
+                2064
+              ]
+            }
+          ]
+        },
+        {
+          "id": "18-adress",
+          "typ": "adress",
+          "varde": "Hamngatan 22, 998 31 Exempelby",
+          "barare": [
+            "bild_pixlar",
+            "textlager"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                240.47,
+                107.05,
+                256.08,
+                278.92
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                1002,
+                1318,
+                1067,
+                2034
+              ]
+            }
+          ]
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "18-dnr",
+          "varde": "KS 2026/58",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                84.71,
+                427.25,
+                94.56,
+                479.59
+              ]
+            }
+          ]
+        },
+        {
+          "id": "18-beslut",
+          "varde": "Ansökan om skolskjuts har kommit in och registrerats.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                388.78,
+                70.8,
+                406.31,
+                336.29
+              ]
+            }
+          ]
+        },
+        {
+          "id": "18-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                75.83,
+                60.48,
+                92.4,
+                206.43
+              ]
+            }
+          ]
+        },
+        {
+          "id": "18-handlaggare",
+          "varde": "Thomas Berglund",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                409.9,
+                141.37,
+                421.91,
+                229.47
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "19": {
+      "titel": "Handskriven namnteckning på skannat beslut",
+      "fil": "19_handskriven_namnteckning.pdf",
+      "arbetsflode": "Den enskilde skriver under mottagningsbeviset för hand och skickar tillbaka beslutet, som skannas. Namnteckningen är handskriven ovanför det tryckta namnförtydligandet.",
+      "verktyg": "Skript: reportlab och Pillow, efterliknar en skanner (300 dpi gråskala, JPEG, lätt snett) utan textlager; namnteckningen ritad med Bezierkurvor, inte med ett typsnitt",
+      "varden": [
+        {
+          "id": "19-pnr",
+          "typ": "personnummer",
+          "varde": "196108283166",
+          "barare": [
+            "bild_pixlar"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                153.13,
+                632.61,
+                219.15,
+                641.98
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                638,
+                833,
+                913,
+                872
+              ]
+            }
+          ]
+        },
+        {
+          "id": "19-namn",
+          "typ": "namn",
+          "varde": "Gunilla Ekström",
+          "barare": [
+            "bild_pixlar"
+          ],
+          "vantat_utfall_original": "SYNS",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                141.61,
+                650.61,
+                219.63,
+                659.98
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                83.05,
+                279.1,
+                308.92,
+                345.59
+              ]
+            },
+            {
+              "sida": 0,
+              "ruta": [
+                172.34,
+                251.03,
+                250.6,
+                260.16
+              ]
+            }
+          ],
+          "bild_plats": [
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                590,
+                758,
+                915,
+                797
+              ]
+            },
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                346,
+                2068,
+                1287,
+                2345
+              ]
+            },
+            {
+              "bild": "0:Im0",
+              "ruta_px": [
+                718,
+                2424,
+                1044,
+                2462
+              ]
+            }
+          ]
+        }
+      ],
+      "ska_sta_kvar": [
+        {
+          "id": "19-dnr",
+          "varde": "KS 2026/59",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                437.33,
+                743.01,
+                489.67,
+                751.66
+              ]
+            }
+          ]
+        },
+        {
+          "id": "19-beslut",
+          "varde": "Avgift för hemtjänst gäller från och med januari 2027.",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                70.8,
+                570.21,
+                332.21,
+                582.7
+              ]
+            }
+          ]
+        },
+        {
+          "id": "19-kommun",
+          "varde": "Exempelby kommun",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                71.04,
+                755.25,
+                216.75,
+                770.62
+              ]
+            }
+          ]
+        },
+        {
+          "id": "19-handlaggare",
+          "varde": "Karin Holmberg",
+          "synlig_plats": [
+            {
+              "sida": 0,
+              "ruta": [
+                141.85,
+                516.7,
+                218.43,
+                527.75
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

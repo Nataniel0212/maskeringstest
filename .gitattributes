@@ -1,0 +1,23 @@
+# Radslut: LF i alla textfiler på alla datorer, så att filerna och deras SHA-256 blir
+# desamma oavsett var repot checkas ut (core.autocrlf på Windows ändrar annars till CRLF).
+* text=auto eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.in text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.cfg text eol=lf
+
+# Binära filer: git ändrar aldrig ett enda byte i dem.
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tif binary
+*.zip binary
+
+# Testfilerna (och deras licensfil) lämnas exakt som byggskripten skrev dem.
+original/** binary

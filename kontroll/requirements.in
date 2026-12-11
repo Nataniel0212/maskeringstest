@@ -1,0 +1,18 @@
+# Kontrollprogrammets beroenden när det körs (inte proven: de står i requirements-dev.txt).
+#
+# Den låsta listan med hashar, kontroll/requirements.txt, görs ur den här filen med pip-tools:
+#
+#   pip-compile --generate-hashes --output-file=kontroll/requirements.txt --strip-extras kontroll/requirements.in
+#
+# Versionerna är de som proven och referensresultaten kördes med (CPython 3.12 på Windows 11).
+# pypdf är låst till exakt 7.3.1: kontrollera.py använder en intern del av pypdf (_encryption)
+# för krypterade filer, och en ny version måste prövas först (se BEROENDEN.md).
+pypdf==7.3.1
+pypdfium2==5.15.2
+Pillow==13.0.0
+cryptography==51.0.1
+asn1crypto==1.5.1
+lxml==6.2.1
+# cryptography behöver cffi, som behöver pycparser. Låsta till samma versioner som ovan.
+cffi==2.1.1
+pycparser==3.12

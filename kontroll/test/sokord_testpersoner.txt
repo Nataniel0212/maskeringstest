@@ -1,0 +1,46 @@
+# Negativ kontroll: varje testpersons personnummer och namn ur bygg/varden.py, ett sökord per rad.
+# Kör kontrollen med --varden på kontroll/test/rena/ (se README.md, nivå 2): alla fem filerna ska bli rena.
+195511082660
+Margareta Hedlund
+195002281839
+Lennart Axelsson
+196902209292
+Torbjörn Sjöberg
+197909212388
+Annika Lindqvist
+198612102395
+Mattias Fransson
+196304213389
+Kerstin Wikström
+195910192631
+Göran Isaksson
+199412072382
+Josefin Mårtensson
+195109081868
+Birgitta Lundgren
+196503143254
+Roger Claesson
+199812222389
+Matilda Söderberg
+197701172392
+Jörgen Blomqvist
+197501149285
+Susanne Hägglund
+195307092691
+Kjell Nyström
+198412132394
+Henrik Jakobsson
+200008132391
+Oskar Hermansson
+199011162964
+Frida Dahlberg
+197109259288
+Malin Forsberg
+198012232396
+Niklas Strömberg
+200409192390
+Hampus Nordin
+200208302380
+Wilma Sundqvist
+196108283166
+Gunilla Ekström

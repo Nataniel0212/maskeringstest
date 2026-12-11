@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+kontroll/wheels/
+dist/
+bygg/ca/
+.pytest_cache/

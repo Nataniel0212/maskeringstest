@@ -1,0 +1,4 @@
+# Bygget av kontroll/Dockerfile behöver bara kravfilen. Allt annat (.venv, kontroll/wheels/,
+# referens/ m.m.) skickas inte till Docker; paketet monteras när containern körs.
+*
+!kontroll/requirements.txt

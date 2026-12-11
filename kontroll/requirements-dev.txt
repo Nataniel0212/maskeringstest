@@ -1,0 +1,21 @@
+# Kontrollprogrammets beroenden plus pytest, för den som vill köra proven.
+# Versionerna är de som användes på byggdatorn (Windows 11, CPython 3.12) 2026-12-09.
+# Hela miljön för proven och bygget, med alla beroenden, är låst med hashar i requirements-lock.txt
+# i paketets rot (se README, Bygga om testfilerna).
+# För att bara köra kontrollen, utan nät, används den låsta listan med hashar i
+# kontroll/requirements.txt och paketen i kontroll/wheels/ (se README).
+#
+# Kontrollen själv: pypdf, pypdfium2, Pillow, cryptography (pypdf behöver det för AES-krypterade
+# filer), asn1crypto och lxml. Inga paket med inbyggd kod som saknar signatur (inte pikepdf):
+# Windows Smart App Control kan stoppa dem.
+pypdf==7.3.1
+pypdfium2==5.15.2
+Pillow==13.0.0
+cryptography==51.0.1
+asn1crypto==1.5.1
+lxml==6.2.1
+pytest==9.2.0
+# Bara för proven: test_pdf_barare.py bygger sina PDF-filer med reportlab och signerar med
+# pyHanko, som bygget (samma versioner som i requirements-bygg.txt). Kontrollen själv använder dem inte.
+reportlab==5.1.3
+pyHanko==0.38.2
