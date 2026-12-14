@@ -21,6 +21,20 @@ Skatteverkets öppna datamängd med testpersonnummer: datamängdens adress, svar
 och datumet står i `bygg/verifierade_testpersonnummer.json`, och `bygg/verifiera_testpersonnummer.py`
 gör om kontrollen (det kräver nät).
 
+## Kom igång
+
+- **Bara titta:** öppna `original/01_svart_ruta_word.pdf` i en PDF-läsare och sök (Ctrl+F) på Hedlund. Namnet
+  ser maskerat ut men går att söka fram. Fler exempel står under Nivå 1. Ingen installation behövs.
+- **Köra kontrollen på Windows:** hämta
+  [hela paketet som zip-fil](https://github.com/Nataniel0212/maskeringstest/releases/download/v1.0/maskeringstest-pdf-word-1.0.zip)
+  (79 MB, kontrollsumman står under [Releases](https://github.com/Nataniel0212/maskeringstest/releases)),
+  packa upp den och följ Nivå 2. Det kräver Python från python.org men inget nät.
+- **Har ni hämtat paketet med git eller med knappen Code och Download ZIP** saknas mappen
+  `kontroll/wheels/`. Följ då Installation från PyPI under Nivå 2.
+
+Kontrollen använder inte nätverket. Paketet nämns också på
+[privera.se/till-it](https://privera.se/till-it/#testfiler), så att ni kan se att det kommer från oss.
+
 ## Innehåll
 
 | Fil eller mapp | Vad |
@@ -157,10 +171,9 @@ Tesseract och med Tesseract 5.4.1 (den som följer med Privera). Med Tesseract b
 i mappens `rapport.json`, och utan Tesseract blev de som det står under Tider nedan. Samma prov
 gjordes i den uppackade zip-filen, med paketen ur dess `kontroll/wheels/`.
 
-Inte provat: CPython 3.11 och 3.13 (paketen för dem finns i `kontroll/wheels/`, och
-`bygg/ladda_ner_wheels.py --kontrollera` bekräftar att det finns ett paket per beroende och version,
-men installationen är inte provad; skriptet kräver paketet packaging, som finns i byggets miljö men
-inte i kontrollens), Linux och `kontroll/Dockerfile`. Med CPython 3.10 går installationen inte: pip
+Installationen utan nät och kontrollen är också provade 2026-12-14 med CPython 3.11.9 och 3.13.17,
+utan Tesseract, med det utfall som står under Tider nedan. Inte provat: Linux och
+`kontroll/Dockerfile`. Med CPython 3.10 går installationen inte: pip
 hittar inga paket för den versionen i `kontroll/wheels/` (provat).
 
 ### Installation från PyPI (med nät)
@@ -168,10 +181,11 @@ hittar inga paket för den versionen i `kontroll/wheels/` (provat).
 Har ni hämtat paketet med git (utan `kontroll/wheels/`), eller har ni en nyare Python än 3.13, går
 samma låsta lista att installera från PyPI på en dator med nät. pip prövar hasharna också då:
 
+    py -3.12 -m venv .venv
     .venv\Scripts\python -m pip install --require-hashes --no-deps -r kontroll\requirements.txt
 
-Provat 2026-12-10 med CPython 3.12.10. På PyPI finns paketen också för CPython 3.14 och 3.15, och
-deras hashar står i `kontroll/requirements.txt`, men det är inte provat av oss.
+Provat 2026-12-10 med CPython 3.12.10 och 2026-12-14 med CPython 3.14.11 och 3.15.3, på Windows 11
+x64 och utan Tesseract.
 
 ### Tesseract (frivilligt)
 
